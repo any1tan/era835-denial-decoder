@@ -1,0 +1,27 @@
+.popup-style-1{width:360px;background:#FAF9F6;color:#18181B;font-family:Inter,system-ui,sans-serif;padding:14px;display:grid;gap:10px;border:1px solid #E4E0D8;}
+.popup-style-2{display:flex;justify-content:space-between;align-items:center;}
+.popup-style-3{font-family:Newsreader,Georgia,serif;font-size:16px;}
+.popup-style-4{font-family:'JetBrains Mono',monospace;font-size:11px;color:#047857;background:#ECFDF5;padding:2px 8px;border-radius:999px;}
+.popup-style-5{width:100%;padding:8px 10px;border:1px solid #C9C3B8;border-radius:7px;font-size:13px;background:#FFFFFF;}
+.popup-style-6{display:flex;gap:6px;flex-wrap:wrap;}
+.popup-style-7{padding:4px 9px;border-radius:999px;border:1px solid #C9C3B8;background:#FFFFFF;font-size:11.5px;cursor:pointer;}
+.popup-style-8{padding:4px 9px;border-radius:999px;border:1px solid #C9C3B8;background:#FFFFFF;font-size:11.5px;cursor:pointer;}
+.popup-style-9{padding:4px 9px;border-radius:999px;border:1px solid #C9C3B8;background:#FFFFFF;font-size:11.5px;cursor:pointer;}
+.popup-style-10{background:#FFFFFF;border:1px solid #E4E0D8;border-radius:8px;padding:10px;font-size:12.5px;display:grid;gap:6px;}
+.popup-style-11{color:#52525B;}
+.popup-style-12{padding:6px 10px;border-radius:6px;border:1px solid #0F4C5C;background:#0F4C5C;color:#FFFFFF;font-size:12px;font-weight:600;cursor:pointer;}
+.popup-style-13{display:flex;justify-content:space-between;font-size:12px;border-top:1px solid #E4E0D8;padding-top:8px;}
+.popup-style-14{color:#0F4C5C;font-weight:600;text-decoration:none;}
+.popup-style-15{color:#52525B;text-decoration:none;}
+html,body.wave-popup{width:360px;min-height:0;background:#faf9f6}
+.wave-popup button{min-height:34px}
+#mv3-code-notes{display:grid;gap:7px;color:#52525b}
+#mv3-code-notes p{display:grid;gap:2px}
+#mv3-code-notes strong{color:#18181b}
+.worksheet{margin:0;padding:12px 14px;border-top:1px solid #e4e0d8}
+.worksheet main,.wave-popup footer{width:auto}
+.worksheet .hero{display:none}
+.worksheet .workspace{display:block;border:0}
+.worksheet section{padding:12px 0;border:0}
+.wave-popup footer{display:flex;justify-content:space-between;align-items:center;padding:0 14px 12px}
+

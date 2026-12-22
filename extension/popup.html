@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ERA835 Denial Decoder</title>
+  <link rel="icon" href="icons/48.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.mjs"></script>
+</head>
+<body class="wave-popup">
+  <div class="popup-style-1">
+      <div class="popup-style-2">
+        <strong class="popup-style-3">ERA835 Denial Decoder</strong>
+        <span class="popup-style-4">Offline lookup</span>
+      </div>
+      <input id="mv3-code-search" type="search" aria-label="CARC or RARC code" placeholder="CO-45, CO-16, PR-2, N130" maxlength="24" class="popup-style-5" />
+      <div class="popup-style-6">
+        <button type="button" data-group="CO" class="popup-style-7">CO · Contractual</button>
+        <button type="button" data-group="PR" class="popup-style-8">PR · Patient</button>
+        <button type="button" data-group="OA" class="popup-style-9">OA · Other</button>
+      </div>
+      <div id="mv3-decode-result" class="popup-style-10">
+        <div id="mv3-code-notes" aria-live="polite"></div>
+        <button type="button" id="mv3-copy-appeal" disabled class="popup-style-12">Copy Billing Note</button>
+      </div>
+      <div class="popup-style-13">
+        <a href="https://era835viewer.com/" target="_blank" rel="noopener" class="popup-style-14">Open Full 835 Ledger →</a>
+        <a href="https://era835viewer.com/mac/" target="_blank" rel="noopener" class="popup-style-15">Offline Mac App</a>
+      </div>
+    </div>
+  <details class="worksheet"><summary>Review an 835 excerpt</summary><main><div class="hero"><h1>Remittance review</h1><p>Check the payer’s adjustment codes and reconcile an 835 excerpt to the cent.</p></div><div class="workspace"><section class="inputs"><div class="sectionhead"><h2>Claim worksheet</h2><button id="sample">Load Sample</button></div><label>Adjustment code<input id="code" type="text" placeholder="CO-45, PR or N130" maxlength="24"></label>
+    <div id="notes" class="lookup" hidden></div><label class="below">835 payment segments<textarea id="segments" rows="6" spellcheck="false" placeholder="Paste a CLP or SVC, followed by its CAS adjustments."></textarea></label>
+    <details><summary>Supported excerpt and code index</summary><p>Use CLP, SVC, CAS and LQ*HE with * element separators and ~ or line endings. Each check subtracts payment and signed CAS amounts from the charge. Claim checks include service adjustments. CLP05 patient responsibility is already reflected in CAS. This worksheet checks pasted amounts only.</p><p>Offline desk notes cover common CARCs and RARCs, plus CO, PR, OA and PI. Verify unfamiliar codes in the <a href="https://x12.org/codes" target="_blank" rel="noreferrer">X12 code lists</a>.</p></details></section>
+<section><div class="sectionhead"><h2>Balance sheet</h2></div><div id="result" aria-live="polite"><div class="resultbox"><small id="caption">Worksheet</small><strong id="metric">Ready for input</strong><small id="detail">Enter the job or load the sample.</small></div>
+<canvas class="diagram" id="graphic" height="78" aria-hidden="true" hidden></canvas><dl id="facts" class="facts"></dl></div><button class="primary" id="copy" disabled>Copy balance note</button><p id="status" class="status" role="status"></p></section></div></main></details>
+  <footer><button id="panel" disabled>Open side panel</button><a href="privacy.html" target="_blank" rel="noopener">Privacy</a></footer>
+</body>
+</html>
