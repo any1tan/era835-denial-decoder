@@ -1,10 +1,11 @@
 {
   "name": "era835-denial-decoder",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "type": "module",
-  "description": "Offline X12 835 CARC/RARC denial code lookup and single-claim balance checker — Chrome/Edge MV3 extension and zero-dependency CLI.",
+  "mcpName": "io.github.any1tan/era835-denial-decoder",
+  "description": "Zero-PHI X12 835 CARC/RARC denial code lookup & integer-cent claim balance checker — MCP Server (local stdio + Streamable HTTP), Chrome/Edge MV3 extension, and zero-dependency CLI.",
   "license": "MIT",
-  "homepage": "https://era835viewer.com/mac/",
+  "homepage": "https://era835viewer.com",
   "repository": {
     "type": "git",
     "url": "https://github.com/any1tan/era835-denial-decoder.git"
@@ -13,21 +14,27 @@
     "url": "https://github.com/any1tan/era835-denial-decoder/issues"
   },
   "bin": {
-    "era835-decode": "./bin/cli.mjs"
+    "era835-decode": "./bin/cli.mjs",
+    "era835-mcp": "./bin/era835-mcp.mjs"
   },
   "engines": {
     "node": ">=18.0.0"
   },
   "scripts": {
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "start": "node bin/era835-mcp.mjs"
   },
   "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
     "x12",
     "edi-835",
     "era-835",
     "carc",
     "rarc",
     "healthcare-billing",
+    "hipaa",
     "chrome-extension",
     "cli",
     "offline"

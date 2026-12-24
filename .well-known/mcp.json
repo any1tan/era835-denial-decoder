@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "publisher": "Any1Tan Studio",
+  "hub_url": "https://mcp.any1tan.com/",
+  "directory_manifest": "https://mcp.any1tan.com/.well-known/mcp.json",
+  "servers": [
+    {
+      "id": "era835-mcp",
+      "name": "ERA835 Denial Decoder MCP",
+      "description": "Stateless zero-PHI X12 835 remittance denial parser (BPR/CLP/SVC/CAS) and CARC/RARC lookup.",
+      "endpoint": "https://api.any1tan.com/mcp/era835",
+      "transport": "streamable-http",
+      "local_stdio_command": "npx -y github:any1tan/era835-denial-decoder",
+      "authentication": {
+        "type": "none",
+        "note": "Public stateless zero-PHI endpoint for synthetic/de-identified X12 835; run local stdio or era835viewer.com for clinic PHI."
+      },
+      "website_url": "https://era835viewer.com/",
+      "desktop_app_url": "https://era835viewer.com/mac/"
+    }
+  ]
+}
