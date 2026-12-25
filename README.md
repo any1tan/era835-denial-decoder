@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![ERA835 Denial Decoder MCP server](https://glama.ai/mcp/servers/any1tan/era835-denial-decoder/badges/score.svg)](https://glama.ai/mcp/servers/any1tan/era835-denial-decoder)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-any1tan-era835-denial-decoder-34f28bc4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-any1tan-era835-denial-decoder-34f28bc4)
+
 Zero-PHI **Model Context Protocol (MCP) Server** (both offline local `stdio` and stateless public **Streamable HTTP** at `https://api.any1tan.com/mcp/era835`), **Chrome/Edge MV3 extension**, and **zero-dependency CLI** to decode X12 835 CARC/RARC denial codes, inspect adjustment group responsibility (`CO`, `PR`, `OA`, `PI`, `CR`), and reconcile claim/service-line balances in exact integer cents.
 
 - **Browser Zero-Upload ERA 835 Viewer:** [era835viewer.com](https://era835viewer.com/)
