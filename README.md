@@ -157,7 +157,7 @@ cat excerpt.txt | node bin/cli.mjs -
 
 No analytics, no telemetry, and no persistent payload storage ([Privacy Policy](https://era835viewer.com/privacy/era835-denial-decoder-mv3)). Built by [Any1Tan Studio](https://any1tan.com/):
 
-- **[era835viewer.com](https://era835viewer.com/)** — Full browser X12 835 ERA viewer, `BPR02` check-total reconciliation, `PLB` provider adjustments & CSV export ([ERA835Desk for Mac](https://era835viewer.com/mac/) · [Mac App Store](https://apps.apple.com/us/app/era835desk-remittance-review/id6841830911?mt=12)).
+- **[era835viewer.com](https://era835viewer.com/)** — Full browser X12 835 ERA viewer, `BPR02` check-total reconciliation, `PLB` provider adjustments, 1-click CARC/RARC Payer Appeal Letter drafter & CSV export ([ERA835Desk for Mac](https://era835viewer.com/mac/) · [Mac App Store](https://apps.apple.com/us/app/era835desk-remittance-review/id6841830911?mt=12)).
 - **[bankstatementextractor.com](https://bankstatementextractor.com/)** — Local-first PDF/CSV bank statement to QuickBooks `QBO` / `OFX` / `Excel` converter & balance validator.
 - **[pakfileeditor.com](https://pakfileeditor.com/)** — Zero-upload WebAssembly `.PAK` / game archive magic-byte inspector, hex viewer, and asset extractor.
 - **[mcp.any1tan.com](https://mcp.any1tan.com/)** — Full directory of Any1Tan Studio live Streamable HTTP MCP endpoints and B2B volume licensing.
