@@ -10,6 +10,16 @@ Zero-PHI **Model Context Protocol (MCP) Server** (both offline local `stdio` and
 - **Native macOS Desktop App (`$49.99` one-time):** [ERA835Desk for Mac](https://era835viewer.com/mac/)
 - **Any1Tan Live MCP Directory (7 Production MCP Servers):** [mcp.any1tan.com](https://mcp.any1tan.com/) ([`/.well-known/mcp.json`](https://mcp.any1tan.com/.well-known/mcp.json))
 
+## Open-Core (MIT Free) vs. RemitDesk 835 Studio Pro (`$19` One-Time Instant ZIP)
+
+| Edition & Capability | Open-Core MIT (This Repo — `$0`) | [RemitDesk 835 Studio Pro (`$19` One-Time ZIP)](https://ko-fi.com/s/fec410639a) |
+| --- | --- | --- |
+| Zero-PHI `X12 835` `BPR`/`CLP`/`SVC`/`CAS` integer-cent balancer & `CARC`/`RARC` lookup (`stdio` MCP, Streamable HTTP, CLI & unpacked MV3) | Included (`MIT`) | Included (`MIT`) |
+| Offline Single-File HTML5 Remittance Studio (`connect-src 'none'`, 4/5/6-week EFT calendar, signed `PLB` `WO`/`L6` recoupment reconciler, `BPR03='D'` debit polarity & 1-click CMS appeal exporter) + Chrome/Firefox MV3 Bundle | — | **Included in Instant `.ZIP`** |
+| Checkout & Terms | Free (`npx` / `git clone`) | **[1-Click `$19` Instant Download](https://ko-fi.com/s/fec410639a)** (Card, Apple Pay & PayPal · No Subscription) |
+
+> **Direct `$19` Instant Checkout:** **[Download RemitDesk 835 Studio Pro (`$19` One-Time `.ZIP`)](https://ko-fi.com/s/fec410639a)** · Free zero-upload browser workbench: **[era835viewer.com](https://era835viewer.com/)** · All bundles: **[ko-fi.com/1tanany/shop](https://ko-fi.com/1tanany/shop)**
+
 ![ERA835 Denial Decoder workspace](docs/01-workspace.png)
 
 ---
